@@ -1,0 +1,6 @@
+name,age,course,score,city,fee_paid,grade
+Aarav Sharma,22,Data Science,88,Kathmandu,True,A
+Bikash KC,23,Data Science,91,Pokhara,True,A
+Nisha Rai,21,Python,55,Kathmandu,True,C
+Hari Bahadur,24,Data Science,70,Lalitpur,True,B
+Priya Gurung,23,ML,85,Kathmandu,True,A

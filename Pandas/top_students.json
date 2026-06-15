@@ -1,0 +1,32 @@
+[
+  {
+    "name":"Bikash KC",
+    "course":"Data Science",
+    "score":91,
+    "rank":1
+  },
+  {
+    "name":"Aarav Sharma",
+    "course":"Data Science",
+    "score":88,
+    "rank":2
+  },
+  {
+    "name":"Priya Gurung",
+    "course":"ML",
+    "score":85,
+    "rank":3
+  },
+  {
+    "name":"Rohan Magar",
+    "course":"ML",
+    "score":83,
+    "rank":4
+  },
+  {
+    "name":"Sita Thapa",
+    "course":"ML",
+    "score":76,
+    "rank":5
+  }
+]

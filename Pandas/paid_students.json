@@ -1,0 +1,47 @@
+[
+  {
+    "name":"Aarav Sharma",
+    "age":22,
+    "course":"Data Science",
+    "score":88,
+    "city":"Kathmandu",
+    "fee_paid":true,
+    "grade":"A"
+  },
+  {
+    "name":"Bikash KC",
+    "age":23,
+    "course":"Data Science",
+    "score":91,
+    "city":"Pokhara",
+    "fee_paid":true,
+    "grade":"A"
+  },
+  {
+    "name":"Nisha Rai",
+    "age":21,
+    "course":"Python",
+    "score":55,
+    "city":"Kathmandu",
+    "fee_paid":true,
+    "grade":"C"
+  },
+  {
+    "name":"Hari Bahadur",
+    "age":24,
+    "course":"Data Science",
+    "score":70,
+    "city":"Lalitpur",
+    "fee_paid":true,
+    "grade":"B"
+  },
+  {
+    "name":"Priya Gurung",
+    "age":23,
+    "course":"ML",
+    "score":85,
+    "city":"Kathmandu",
+    "fee_paid":true,
+    "grade":"A"
+  }
+]

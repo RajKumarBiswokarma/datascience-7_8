@@ -1,0 +1,9 @@
+,name,age,course,score,city,fee_paid
+0,Aarav Sharma,22,Data Science,88,Kathmandu,True
+1,Sita Thapa,20,ML,76,Lalitpur,False
+2,Bikash KC,23,Data Science,91,Pokhara,True
+3,Nisha Rai,21,Python,55,Kathmandu,True
+4,Rohan Magar,22,ML,83,Biratnagar,False
+5,Hari Bahadur,24,Data Science,70,Lalitpur,True
+6,Gita Kumari,20,Python,62,Pokhara,False
+7,Priya Gurung,23,ML,85,Kathmandu,True
